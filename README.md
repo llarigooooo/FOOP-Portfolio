@@ -61,7 +61,7 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 
 - **What was hard, and what helped:** The Profile Card activity was challenging for me because I got confused about how to properly declare and display variables. I also had difficulty understanding the difference between regular variables and constants. What helped me was reviewing the examples from our lessons and practicing how to write the code until I understood it better.
 
-- **My best program here:** [Variables and Data Types - Larigo.java](<01-Java-basics/Variables and Data Types/Larigo.java>)
+- **My best program here:** [Variables and Data Types - Larigo.java](<01-Java-Basics/Variables and Data Types/Larigo.java>)
 
 ### Topic 2: Control Structures
 - **What I learned:** I learned how to use a for loop to repeat instructions based on the number of days entered. I also learned how to use accumulators and counters to calculate the total steps and count how many days reached the 10,000-step goal. Additionally, I practiced calculating averages and displaying decimal values using printf().
